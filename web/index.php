@@ -1,4 +1,5 @@
-#Comentar
+#Comentario
+
 
 <?php 
 $host = 'db'; 
