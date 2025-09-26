@@ -1,3 +1,5 @@
+#Comentar
+
 <?php 
 $host = 'db'; 
 $db   = getenv('MYSQL_DATABASE') ?: 'appdb'; 
